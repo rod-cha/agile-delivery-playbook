@@ -1,86 +1,66 @@
-# agile-delivery-playbook
+# Rod Cha | Program Management Portfolio
 
-## Overview
+## Welcome
 
-This repository showcases practical approaches to Agile project delivery, Scrum team leadership, sprint management, stakeholder collaboration, and continuous improvement.
+I'm a Program Manager with 14+ years of experience leading enterprise digital initiatives, Agile delivery, and cross-functional technology teams.
 
-Drawing from experience managing enterprise digital experiences and technology initiatives, this playbook outlines processes and practices that help cross-functional teams deliver work predictably while balancing business priorities, technical capacity, and quality.
+My background includes Scrum leadership, technical release management, project governance, roadmap planning, and delivery of complex digital experiences.
 
-## Agile Delivery Approach
+This portfolio highlights practical approaches and frameworks developed from my experience managing digital platforms and technology initiatives.
 
-My approach to Agile delivery focuses on three core principles:
+## Portfolio
 
-- **Transparency:** Maintain clear visibility into priorities, progress, risks, dependencies, and delivery timelines.
-- **Collaboration:** Build alignment between product owners, engineering, creative, QA, account teams, and business stakeholders.
-- **Continuous Improvement:** Identify opportunities to improve workflows, remove delivery obstacles, and create more predictable outcomes.
+### 1. Agile Delivery Playbook
 
-## Team Structure & Leadership
+An overview of Agile delivery practices, Scrum team leadership, stakeholder collaboration, and continuous improvement.
 
-Experience leading two concurrent Scrum teams supporting enterprise digital platforms and coordinating delivery across additional development teams.
+[Explore Agile Delivery Playbook](./README.md)
 
-Key responsibilities included:
+### 2. Sprint Planning & Capacity Management
 
-- Facilitating collaboration across product, creative, engineering, and QA teams.
-- Aligning sprint priorities with product owners and business stakeholders.
-- Managing dependencies across teams working within a shared codebase.
-- Coordinating cross-team discussions through Scrum of Scrums.
-- Supporting consistent delivery practices and team accountability.
+Practical approaches to sprint planning, velocity management, resource capacity, backlog prioritization, and balancing delivery commitments.
 
-## Scrum Ceremonies & Practices
+[Explore Sprint Planning & Capacity Management](./sprint-planning-capacity-management.md)
 
-Facilitated and supported core Scrum ceremonies to maintain team alignment and delivery momentum.
+### 3. Release Management Framework
 
-| Practice | Purpose |
-|---|---|
-| Sprint Planning | Establish sprint priorities and achievable commitments |
-| Daily Scrum | Identify blockers and maintain visibility into progress |
-| Story Pointing | Estimate effort and support capacity planning |
-| Sprint Reviews | Demonstrate completed work and gather feedback |
-| Retrospectives | Identify improvements to team processes and workflows |
-| Backlog Management | Maintain prioritized and actionable work items |
+A structured approach to coordinating software releases, managing deployment activities, supporting UAT, and aligning cross-functional teams through production releases.
 
-## Sprint & Capacity Management
+[Explore Release Management Framework](./release-management-framework.md)
 
-Balanced business priorities with engineering capacity to establish realistic sprint commitments.
+### 4. Project Roadmap & Governance
 
-Key practices included:
+Frameworks for project intake, roadmap planning, budget oversight, resource management, stakeholder alignment, and delivery governance.
 
-- Working with product owners to prioritize and refine backlogs.
-- Monitoring sprint velocity and team capacity.
-- Evaluating scope against available resources and delivery timelines.
-- Adjusting scope or negotiating timing when commitments exceeded realistic capacity.
-- Communicating delivery expectations and potential risks to stakeholders.
+[Explore Project Roadmap & Governance](./project-roadmap-governance.md)
 
-## Stakeholder & Cross-Team Collaboration
+## Core Areas of Expertise
 
-Coordinated delivery across multiple teams supporting enterprise digital platforms and ongoing website enhancements.
+- Program & Project Management
+- Agile Delivery & Scrum Leadership
+- Technical Release Management
+- Sprint Planning & Capacity Management
+- Project Intake & Prioritization
+- Roadmap Planning & Governance
+- Budget & Resource Management
+- Cross-Functional Team Leadership
+- Risk & Dependency Management
+- Stakeholder Engagement
 
-Key practices included:
+## Professional Experience
 
-- Maintaining visibility into cross-team dependencies.
-- Facilitating alignment between technical teams and business stakeholders.
-- Coordinating shared-codebase releases.
-- Communicating priorities, risks, and delivery timelines.
-- Supporting UAT and release readiness activities.
+**Team One | April 2012 – June 2026**
 
-## Continuous Improvement
+Led enterprise digital delivery initiatives supporting Lexus digital experiences, coordinating cross-functional teams across product, creative, engineering, and QA.
 
-Focused on improving delivery processes, roadmap visibility, and prioritization.
+Experience includes managing concurrent Scrum teams, facilitating Agile practices, coordinating releases across shared codebases, and improving project intake and roadmap visibility.
 
-Examples of improvement initiatives included:
+## About This Portfolio
 
-- Streamlining project intake and prioritization.
-- Improving roadmap visibility through real-time status updates.
-- Aligning quarterly scope with available team capacity.
-- Facilitating prioritization discussions to resolve competing business needs.
-- Improving communication and predictability across delivery teams.
+The materials in this repository are illustrative frameworks based on professional experience. They are intended to demonstrate project management approaches, delivery practices, and operational thinking.
 
-## Delivery Philosophy
+No proprietary company, client, or confidential project information is included.
 
-Successful Agile delivery is about more than completing sprint commitments. It requires creating an environment where teams understand priorities, have realistic expectations, communicate openly, and can consistently deliver quality solutions.
+## Connect
 
-My focus is on bringing structure, transparency, and collaboration to complex technology initiatives while keeping teams aligned with business objectives.
-
----
-
-*This playbook represents generalized delivery practices based on professional experience. Examples are illustrative and contain no confidential client or company information.*
+[LinkedIn](https://www.linkedin.com/in/rodcha/)
