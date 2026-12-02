@@ -14,7 +14,7 @@ This portfolio highlights practical approaches and frameworks developed from my 
 
 An overview of Agile delivery practices, Scrum team leadership, stakeholder collaboration, and continuous improvement.
 
-[Explore Agile Delivery Playbook](./README.md)
+[Explore Agile Delivery Playbook](./agile-delivery-playbook.md)
 
 ### 2. Sprint Planning & Capacity Management
 
