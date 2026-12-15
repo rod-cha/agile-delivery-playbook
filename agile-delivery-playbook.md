@@ -6,7 +6,7 @@ This playbook outlines practical approaches to leading Agile teams, managing sof
 
 It reflects experience leading concurrent Scrum teams supporting enterprise digital platforms and coordinating cross-functional delivery across multiple teams.
 
-## My Approach to Agile Leadership
+## Approach to Agile Leadership
 
 I focus on creating an environment where teams have clear priorities, realistic commitments, and the ability to deliver consistently.
 
